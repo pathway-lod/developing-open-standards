@@ -257,7 +257,7 @@ Table: Working groups of the BioHackathon project and their participants (a part
 | Working group | Participants |
 | --- | --- |
 | Terms | Denise Slenter, Sajal Paudyal, Sebastian Beier |
-| Pilots | Genomics and transcriptomics: Niccolò Bianchi. Metabolomics: Liese van Ommeren, Kumar Saurabh Singh, Anshika Chowdhary, Steffen Neumann. Paired omics: Kumar Saurabh Singh, Anastasiia Okhtienko. |
+| Pilots | Genomics and transcriptomics: Niccolò Bianchi. Metabolomics: Liese van Ommeren, Kumar Saurabh Singh, Anshika Chowdhary. Paired omics: Kumar Saurabh Singh, Anastasiia Okhtienko. |
 | Visualization and extraction of results | Martin Engst, Kumar Saurabh Singh, Elena Del Pup, Sebastian Beier (partly) |
 | Submission system | This was part of a collective discussion and brainstorming. |
 
@@ -536,7 +536,7 @@ We intend to submit the seven term requests of section 1 of the Results to the m
 Elena Del Pup and Denise Slenter were supported by the ELIXIR Europe BioHackathon travel grant as co-leaders. Kumar Saurabh Singh and Sajal Paudyal are supported by NWO Open Science NL fund (project nr. 500.040.2534). This project is funded by Netherlands Organization for Scientific Research (NWO), Vidi Grant VI.Vidi.213.183 to Marnix Medema. 
 
 ## Acknowledgements
-We thank Nicola Zamboni and Adriano Rutz (ETH) for supervising Elena Del Pup during the preparation of the BioHackathon and the writing of this report. We thank Panayiotis Smeros (SIB) for helping with the SIB SPARQL examples interface, and Dominik Martinát (Palacký University Olomouc) for pointing us to the documentation of the correct IDSM queries for the evidence tier queries. Thank you to Tobias Kuhn and Ashley Caselli (Knowledge Pixels) for joining the BioHackathon online to present Nanopublications and thier potential use in a decentralized submission system of multi-omics data. We also thank the other BioHackathon 2026 project participants for the feedback provided during the brainstorming and poster session, and ELIXIR Europe for selecting our project and supporting us with two travel grants for onsite participation.
+We thank Nicola Zamboni and Adriano Rutz (ETH) for supervising Elena Del Pup during the preparation of the BioHackathon and the writing of this report. We thank Panayiotis Smeros (SIB) for helping with the SIB SPARQL examples interface, and Dominik Martinát (Palacký University Olomouc) for pointing us to the documentation of the correct IDSM queries for the evidence tier queries. We thank Steffen Neumann (Leibniz Institute of Plant Biochemistry, Halle) for his input in the BioHackathon discussions on metabolite ontologies. Thank you to Tobias Kuhn and Ashley Caselli (Knowledge Pixels) for joining the BioHackathon online to present Nanopublications and thier potential use in a decentralized submission system of multi-omics data. We also thank the other BioHackathon 2026 project participants for the feedback provided during the brainstorming and poster session, and ELIXIR Europe for selecting our project and supporting us with two travel grants for onsite participation.
 
 
 ```{=latex}
