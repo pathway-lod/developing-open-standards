@@ -112,7 +112,7 @@ Our goals during BioHackathon Europe 2026 were:
 
 # Implementation
 
-All work is open and lives in the repository [pathway-lod/lod-pathways-community](https://github.com/pathway-lod/lod-pathways-community): the specifications, the discussion workflow, the validation shapes, the pilots, and the generated outputs.
+All work is open and lives in the repository [pathway-lod/lod-pathways-community](https://github.com/pathway-lod/lod-pathways-community): the specifications, the discussion workflow, the validation shapes, the pilots, and the generated outputs. Release 1.0.0 of the repository is archived on Zenodo and is the version this report describes; please cite it when you reuse the specification, the shapes or the pilots [@citesAsDataSource:LODPCommunityCode].
 
 ## Collecting Requirements from the Plant Multi Omics Community: Questionnaire to Plant Science Labs 
 
